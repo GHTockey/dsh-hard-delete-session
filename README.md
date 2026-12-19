@@ -28,21 +28,19 @@
 
 #### From GitHub
 
-Use **Plugins → Add plugin** in the DSH Web UI and provide one of:
+Use **Plugins → Add plugin** in the DSH Web UI and provide the HTTPS Git spec:
 
 ```text
-github:GHTockey/dsh-hard-delete-session
-```
-
-```text
-https://github.com/GHTockey/dsh-hard-delete-session
+git+https://github.com/GHTockey/dsh-hard-delete-session.git
 ```
 
 Or install from the DSH CLI:
 
 ```sh
-dsh plugin --profile web add github:GHTockey/dsh-hard-delete-session
+dsh plugin --profile web add git+https://github.com/GHTockey/dsh-hard-delete-session.git
 ```
+
+The explicit `git+https` form is recommended because it works without an SSH key configured for GitHub. The `github:` shorthand may use SSH depending on your pnpm configuration.
 
 After installation, open **Plugins** and confirm that **Session hard delete** is listed and enabled. If the running DSH process does not hot-reload the bundle, restart DSH.
 
@@ -136,21 +134,19 @@ node --check client.js
 
 #### 从 GitHub 安装
 
-在 DSH Web 中打开 **插件 → 添加插件**，输入以下任一地址：
+在 DSH Web 中打开 **插件 → 添加插件**，输入以下 HTTPS Git 地址：
 
 ```text
-github:GHTockey/dsh-hard-delete-session
-```
-
-```text
-https://github.com/GHTockey/dsh-hard-delete-session
+git+https://github.com/GHTockey/dsh-hard-delete-session.git
 ```
 
 或通过 DSH CLI 安装：
 
 ```sh
-dsh plugin --profile web add github:GHTockey/dsh-hard-delete-session
+dsh plugin --profile web add git+https://github.com/GHTockey/dsh-hard-delete-session.git
 ```
+
+推荐使用显式的 `git+https` 形式，无需为 GitHub 配置 SSH 密钥；`github:` 简写可能因 pnpm 配置而改用 SSH。
 
 安装完成后，在 **插件** 页面确认“会话彻底删除”已列出并启用。若当前 DSH 进程未自动热加载，请重启 DSH。
 
