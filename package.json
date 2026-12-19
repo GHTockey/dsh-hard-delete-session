@@ -1,0 +1,56 @@
+{
+  "name": "dsh-hard-delete-session",
+  "version": "1.0.0",
+  "description": "Permanently delete DeepSeek Harness Web sessions from the sidebar, including loaded sessions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "GHTockey",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session-management",
+    "hard-delete"
+  ],
+  "homepage": "https://github.com/GHTockey/dsh-hard-delete-session#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GHTockey/dsh-hard-delete-session.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GHTockey/dsh-hard-delete-session/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

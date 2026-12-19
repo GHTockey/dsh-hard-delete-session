@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session hard delete",
+    "description": "Adds an irreversible permanent-delete action to DeepSeek Harness Web session menus. After confirmation, running or loaded sessions are stopped and safely unloaded; the session log, workspace membership, pin/archive records, and projection cache are then removed. Active work in a deleted session is interrupted. Supports local JSONL session storage only."
+  }
+}
