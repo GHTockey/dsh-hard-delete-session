@@ -1,6 +1,6 @@
 {
   "name": "dsh-hard-delete-session",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Permanently delete DeepSeek Harness Web sessions from the sidebar, including loaded sessions.",
   "type": "module",
   "license": "MIT",
